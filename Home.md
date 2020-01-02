@@ -28,6 +28,7 @@
 | ------------- |:-------------:| -----:|
 | ID      | integer | not null, indexed, primary key |
 | username      | string      |   not null, indexed, unique |
+| email      | string      |   not null, unique |
 | password_digest | string      |    not null |
 | session_token | string      |  not null |
 | subscribed_cattits | integer      |    n/a  |
@@ -41,6 +42,16 @@
 | description      | string      |   n/a |
 | profile_img_link      | string      |   n/a |
 | subscriber_ids | integer      |  n/a |
+
+## Subcattit
+| Column Name       | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| ID      | integer | not null, indexed, primary key |
+| moderator_id      | integer      |   not null, unique |
+| description      | string      |   n/a |
+| img_link      | string      |   n/a |
+| subscriber_ids | integer      |  n/a |
+| num_subscribers | integer      | not null, default: 0 |
 
 
 
