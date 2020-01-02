@@ -53,6 +53,14 @@
 | subscriber_ids | integer      |  n/a |
 | num_subscribers | integer      | not null, default: 0 |
 
+## Cattit_Feed
+| Column Name       | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| user_id | integer | not null, unique |
+| subscribed_users      | references      |   indexed, foreign_key |
+| subscribed_subreddits      | references      |  indexed, foreign_key |
+
+
 
 
 
