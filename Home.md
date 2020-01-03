@@ -1,6 +1,6 @@
 ### Cattit Wiki! (Nya)
 
-![hard at work](https://gifimage.net/wp-content/uploads/2017/10/cat-typing-on-keyboard-gif-8.gif)
+![hard at work](https://media.boingboing.net/wp-content/uploads/2019/01/giphy-3.gif)
 
 # Cattit Design Documents
 
