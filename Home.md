@@ -6,4 +6,4 @@
 
 * [Schema](https://github.com/minibells/Cattit/wiki/Schema)
 
-* [Frontend Routes](https://github.com/minibells/Cattit/wiki/FrontendRoutes)
+* [Frontend Routes](https://github.com/minibells/Cattit/wiki/Frontend-Routes)
