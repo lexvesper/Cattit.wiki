@@ -29,8 +29,8 @@
 | email      | string      |   not null, unique |
 | password_digest | string      |    not null |
 | session_token | string      |  not null |
-| subscribed_cattits | integer      |    n/a  |
-| subscribed_profiles | integer      |    n/a  |
+| subbed_cattits | integer      |    n/a  |
+| subbed_profiles | integer      |    n/a  |
 
 ## Profile
 | Column Name       | Data Type           | Details  |
@@ -55,8 +55,8 @@
 | Column Name       | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | user_id | integer | not null, unique |
-| subscribed_users      | references      |   indexed, foreign_key |
-| subscribed_subreddits      | references      |  indexed, foreign_key |
+| subbed_users      | references      |   indexed, foreign_key |
+| subbed_subCattits      | references      |  indexed, foreign_key |
 
 
 
