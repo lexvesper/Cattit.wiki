@@ -5,3 +5,5 @@
 # Cattit Design Documents
 
 * [Schema](https://github.com/minibells/Cattit/wiki/Schema)
+
+* [Frontend Routes](https://github.com/minibells/Cattit/wiki/FrontendRoutes)
