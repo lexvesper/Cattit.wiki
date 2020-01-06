@@ -6,6 +6,8 @@
 
 * [Schema](https://github.com/minibells/Cattit/wiki/Schema)
 
+* [Sample State](https://github.com/minibells/Cattit/wiki/Sample-State)
+
 * [Frontend Routes & Components](https://github.com/minibells/Cattit/wiki/Frontend-Routes)
 
 * [Backend Routes](https://github.com/minibells/Cattit/wiki/Backend-Routes)
