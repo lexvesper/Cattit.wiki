@@ -2,6 +2,7 @@
 
 ```
 entities: {
+
   subCattits: {
     1: {
      id: 1,
@@ -31,6 +32,7 @@ entities: {
          }
        }
     }
+
    users: {
      2: {
        id: 3,
@@ -41,14 +43,6 @@ entities: {
       }
     }
   }
-
-
-
-
-
-
-
-
 }
 
 
