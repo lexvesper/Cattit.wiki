@@ -8,7 +8,7 @@ Components are organized as follows:
     * `main component`
     * `sidebar`
 
-The following routes, defined in App, will render components under `navbar`
+The following routes, defined in App, will render components under `navbar` with `sidebar` to the right
 
 `/`
   * `FeedComponent`
