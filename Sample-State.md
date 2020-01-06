@@ -24,6 +24,7 @@
               },
               "2": {
                 "id": 2,
+                "parent_id": 1,
                 "author_id": 3,
                 "post_id": 1,
                 "body": "like tree law!",
