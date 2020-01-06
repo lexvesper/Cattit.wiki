@@ -15,7 +15,7 @@
   * `/api/session` -- `DELETE` <- log out
 ***
 
-### `subCattit`
+### `subCattits`
   * `/api/:subCattitName/` -- `GET` <- returns a subCattit
   * `/api/:subCattitName/edit` -- `GET` <- form page to for subCattit edit form
   * `/api/:subCattitName/post` -- `GET` <- form page for subCattit post form
@@ -42,7 +42,7 @@
   * `/api/:subCattitName/:postId/:commentId` -- `DELETE` <- deletes a comment on a subCattit
 ***
 
-### `user profile`
+### `user profiles`
   * `/api/u/:userName` -- `GET` <- returns profile for a user (all user's posts)
   * `/api/u/:userName/edit` -- `GET` <- edit user profile
   * `/api/u/:userName/follow` -- `POST` <- follow a user's profile
