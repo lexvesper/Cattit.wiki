@@ -9,3 +9,5 @@
 * [Frontend Routes & Components](https://github.com/minibells/Cattit/wiki/Frontend-Routes)
 
 * [Backend Routes](https://github.com/minibells/Cattit/wiki/Backend-Routes)
+
+* [MVP List](https://github.com/minibells/Cattit/wiki/MVP-List)
