@@ -4,7 +4,11 @@
     "subCattits": {
       "1": {
         "id": 1,
-        "name": "trees"
+        "name": "trees".
+        "description": "FOR DISCUSSION OF ACTUAL TREES",
+        "moderator_id": [1],
+        "subscriber_ids": [4, 17, 8],
+        "num_subscribers": 3
       }
     },
     "comments": {
