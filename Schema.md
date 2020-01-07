@@ -31,15 +31,8 @@
 | session_token | string      |  not null |
 | subbed_cattits | integer      |    n/a  |
 | subbed_profiles | integer      |    n/a  |
+| description | text      |    null: true  |
 
-## Profile
-| Column Name       | Data Type           | Details  |
-| ------------- |:-------------:| -----:|
-| ID      | integer | not null, indexed, primary key |
-| user_id      | integer      |   not null, unique |
-| description      | string      |   n/a |
-| profile_img_link      | string      |   n/a |
-| subscriber_ids | integer      |  n/a |
 
 ## Subcattit
 | Column Name       | Data Type           | Details  |
@@ -61,9 +54,8 @@
 ## Voting
 | Column Name       | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
-| user_id | integer | not null, unique |
-| subbed_users      | references      |   indexed, foreign_key |
-| subbed_subCattits      | references      |  indexed, foreign_key |
+| updoots      | references      |   indexed, foreign_key |
+
 
 
 
