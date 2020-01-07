@@ -1,4 +1,5 @@
 ## Frontend Meowts 
+##TODO replace subcattit id with name 
 
 Components are organized as follows:
 
@@ -31,7 +32,7 @@ The following routes, defined in App, will render components under `navbar` with
 `c/:subCattitId/create`
   * `PostForm`
 
-`c/:subCattitId/:postId`
+`c/:subCattitName/:postId`
   * `SubcattitPostShow`
 
 `c/:subCattitId/:postId/comment`
