@@ -1,5 +1,4 @@
 ## Frontend Meowts 
-##TODO replace subcattit id with name 
 
 Components are organized as follows:
 
