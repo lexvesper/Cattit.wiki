@@ -1,6 +1,7 @@
 ## HTML
 * `GET /` `staticPagesController#root`
 ***
+#TODO MAKE SNAEK
 
 ## API Endpoints
 ### `users`
