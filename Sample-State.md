@@ -33,7 +33,7 @@
         "post_id": 1,
         "author_id": 3,
         "title": "How to use catnip?",
-        "body": "Idk guys I'm new I'm really clueless",
+        "body": "Idk guys I'm new I'm really clueless, help meowt here",
         "upvotes": 3
       }
     },
