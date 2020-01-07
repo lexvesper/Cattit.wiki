@@ -5,9 +5,8 @@
 
 ## API Endpoints
 ### `users`
-  * `/api/users/:userId` -- `GET` <- returns a user's profile
-  * `/api/users/:userId/edit` -- `GET` <- form page to for user profile edit form
-  * `/api/users/:userId` -- `POST` <- form page to for user profile edit form
+  * `/api/users/:user_id` -- `GET` <- returns a user's profile
+  * `/api/users/:user_id` -- `POST` <- form page to for user profile edit form
   * `/api/users/` -- `POST` <- creates a new user
 ***
 
