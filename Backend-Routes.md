@@ -1,7 +1,6 @@
 ## HTML
 * `GET /` `staticPagesController#root`
 ***
-#TODO MAKE SNAEK
 
 ## API Endpoints
 ### `users`
@@ -16,36 +15,36 @@
 ***
 
 ### `subCattits`
-  * `/api/:subCattitName/` -- `GET` <- returns a subCattit
-  * `/api/:subCattitName/edit` -- `GET` <- form page to for subCattit edit form
-  * `/api/:subCattitName/post` -- `GET` <- form page for subCattit post form
-  * `/api/:subCattitName/` -- `POST` <- posts to a subCattit
-  * `/api/:subCattitName/follow` -- `POST` <- subscribes to a subCattit
-  * `/api/:subCattitName/follow` -- `DELETE` <- subscribes to a subCattit
-  * `/api/:subCattitName/` -- `DELETE` <- deletes a subCattit
+  * `/api/:sub_cattit_name/` -- `GET` <- returns a subCattit
+  * `/api/:sub_cattit_name/edit` -- `GET` <- form page to for subCattit edit form
+  * `/api/:sub_cattit_name/post` -- `GET` <- form page for subCattit post form
+  * `/api/:sub_cattit_name/` -- `POST` <- posts to a subCattit
+  * `/api/:sub_cattit_name/follow` -- `POST` <- subscribes to a subCattit
+  * `/api/:sub_cattit_name/follow` -- `DELETE` <- subscribes to a subCattit
+  * `/api/:sub_cattit_name/` -- `DELETE` <- deletes a subCattit
 
 ***
 
 ### `posts`
-  * `/api/:subCattitName/:postId` -- `GET` <- returns a post on a subCattit
-  * `/api/:subCattitName/:postId/edit` -- `GET` <- form page to for post edit form
-  * `/api/:subCattitName/post` -- `GET` <- form page for subCattit post form
-  * `/api/:subCattitName/` -- `POST` <- posts to a subCattit
-  * `/api/:subCattitName/:postId` -- `DELETE` <- deletes a post on a subCattit
+  * `/api/:sub_cattit_name/:postId` -- `GET` <- returns a post on a subCattit
+  * `/api/:sub_cattit_name/:postId/edit` -- `GET` <- form page to for post edit form
+  * `/api/:sub_cattit_name/post` -- `GET` <- form page for subCattit post form
+  * `/api/:sub_cattit_name/` -- `POST` <- posts to a subCattit
+  * `/api/:sub_cattit_name/:postId` -- `DELETE` <- deletes a post on a subCattit
 ***
 
 ### `comments`
-  * `/api/:subCattitName/:postId/comments` -- `GET` <- returns all comments for a post on a subCattit
-  * `/api/:subCattitName/:postId/comments/edit` -- `GET` <- form page for comment edit form
-  * `/api/:subCattitName/:postId/:commentId` -- `GET` <- returns comment and child comments on a post
-  * `/api/:subCattitName/:postId/` <- `POST` -- posts to comment to post on subCattit
-  * `/api/:subCattitName/:postId/:commentId` -- `DELETE` <- deletes a comment on a subCattit
+  * `/api/:sub_cattit_name/:postId/comments` -- `GET` <- returns all comments for a post on a subCattit
+  * `/api/:sub_cattit_name/:postId/comments/edit` -- `GET` <- form page for comment edit form
+  * `/api/:sub_cattit_name/:postId/:commentId` -- `GET` <- returns comment and child comments on a post
+  * `/api/:sub_cattit_name/:postId/` <- `POST` -- posts to comment to post on subCattit
+  * `/api/:sub_cattit_name/:postId/:commentId` -- `DELETE` <- deletes a comment on a subCattit
 ***
 
 ### `user profiles`
-  * `/api/u/:userName` -- `GET` <- returns profile for a user (all user's posts)
-  * `/api/u/:userName/edit` -- `GET` <- edit user profile
-  * `/api/u/:userName/follow` -- `POST` <- follow a user's profile
-  * `/api/u/:userName/follow` -- `DELETE` <- follow a user's profile
+  * `/api/u/:username` -- `GET` <- returns profile for a user (all user's posts)
+  * `/api/u/:username/edit` -- `GET` <- edit user profile
+  * `/api/u/:username/follow` -- `POST` <- follow a user's profile
+  * `/api/u/:username/follow` -- `DELETE` <- follow a user's profile
 ***
 
