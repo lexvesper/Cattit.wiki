@@ -45,10 +45,10 @@
 | Column Name       | Data Type           | Details  |
 | ------------- |:-------------:| -----:|
 | ID      | integer | not null, indexed, primary key |
-| moderator_id      | integer      |   not null, unique |
+| name | string | not null, unique
+| moderator_id      | integer, array: true      |   not null, unique |
 | description      | string      |   n/a |
-| img_link      | string      |   n/a |
-| subscriber_ids | integer      |  n/a |
+| subscriber_ids | integer, array: true     |  n/a |
 | num_subscribers | integer      | not null, default: 0 |
 
 ## Cattit_Feed
