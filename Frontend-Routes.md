@@ -19,19 +19,19 @@ The following routes, defined in App, will render components under `navbar` with
 `/signup`
   * `SessionForm`
 
-`/c/:subCattitName`
+`/:subCattitName`
  * `SubCattitComponent`
 
-`c/users/:userId`
+`/users/:userId`
   * `ProfileComponent`
 
 
-`c/:subCattitName/create`
+`/:subCattitName/create`
   * `PostForm`
 
-`c/:subCattitName/:postId`
+`/:subCattitName/:postId`
   * `SubcattitPostShow`
 
-`c/:subCattitName/:postId/comment`
+`/:subCattitName/:postId/comment`
   * `SubcattitCommentForm`
 
