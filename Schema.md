@@ -58,5 +58,12 @@
 | subbed_users      | references      |   indexed, foreign_key |
 | subbed_subCattits      | references      |  indexed, foreign_key |
 
+## Voting
+| Column Name       | Data Type           | Details  |
+| ------------- |:-------------:| -----:|
+| user_id | integer | not null, unique |
+| subbed_users      | references      |   indexed, foreign_key |
+| subbed_subCattits      | references      |  indexed, foreign_key |
+
 
 
