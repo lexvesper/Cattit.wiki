@@ -13,12 +13,6 @@ The following routes, defined in App, will render components under `navbar` with
 `/`
   * `FeedComponent`
 
-`/login`
-  * `SessionForm`
-
-`/signup`
-  * `SessionForm`
-
 `/:subCattitName`
  * `SubCattitComponent`
 
