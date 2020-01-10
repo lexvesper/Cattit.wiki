@@ -19,6 +19,7 @@ Hosting on Heroku
 * Posts made on subCattit have associations to that subCattit
 * Sidebar box for "subscribe" and subcattit description (same component)
 * Separate page for create post form
+* Post show page
 * Infinite scroll
 
 ### 4. Feed
