@@ -32,7 +32,7 @@ Separate component from posts component (fetches ALL posts).
 
 
 ### 5/6?. Upvotes, Downvotes, Follows and Subscriptions 
-* Functions: exactly as it says on the tin
+* Function: exactly as it says on the tin
 * Subscriptions/follows allow customization of feed for users (bonus?) 
 * Upvotes/Downvotes increment a single counter in the appropriate direction. 
 * Subscriptions for subCattits 
