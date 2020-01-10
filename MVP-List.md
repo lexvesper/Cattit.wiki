@@ -18,6 +18,7 @@ Hosting on Heroku
 * User can create and delete their own text posts
 * Posts made on subCattit have associations to that subCattit
 * Sidebar box for "subscribe" and subcattit description (same component)
+* Separate page for create post form
 * Infinite scroll
 
 ### 4. Feed
