@@ -57,8 +57,8 @@ May swap priorities with upvotes/etc. functionality, depending on what makes thi
 * Field name displays fully in input field before clicked 
 * Error handing is specific to incorrect field, additional error styling 
 * Sign up is multi-step process in modal (BIG bonus)
-* Greeting message displays user's custom icon (bonus)
+* Greeting message displays user's custom icon 
 * Option to organize feed/subCattit posts by "Hot", "Best", "New", and "Controversial" (BIG bonus)
-* Subcattit sidebar showing moderators, custom rules/links/flairs (BONUS)
+* Subcattit sidebar showing moderators, custom rules/links/flairs 
 * Users can upload images/video/links (BIG BONUS)
 
