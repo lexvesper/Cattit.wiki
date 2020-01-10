@@ -1,7 +1,7 @@
 ## MVP List
 
 ### 1. Hosting on Heroku -- DONE!
-Hosting on Heroku -- DONE!
+Hosting on Heroku
 
 ### 2. User Authentication / Nav Bar & Dropdown -- DONE!
 * User can log in and out and current user persists
