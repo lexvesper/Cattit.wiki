@@ -54,7 +54,7 @@ May swap priorities with upvotes/etc. functionality, depending on what makes thi
 
 ### Bonuses 
 * Top nav bar has search function 
-* Field name displays fully in input field before clicked 
+* Field name displays fully in input field before clicked on login/signup
 * Error handing is specific to incorrect field, additional error styling 
 * Sign up is multi-step process in modal (BIG bonus)
 * Greeting message displays user's custom icon 
